@@ -1,0 +1,5 @@
+# Target: standard 64-bit CPython 3.13 (not the free-threaded 3.13t build).
+# First install a matching PyTorch/torchaudio wheel using the official selector:
+# https://pytorch.org/get-started/locally/
+# V-TTS declares Python >=3.8; run a smoke check after installation on 3.13.
+git+https://github.com/tronghieuit/v-tts.git@v1.0.5#egg=v-tts
